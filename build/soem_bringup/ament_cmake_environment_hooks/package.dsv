@@ -1,0 +1,4 @@
+source;share/soem_bringup/local_setup.bash
+source;share/soem_bringup/local_setup.dsv
+source;share/soem_bringup/local_setup.sh
+source;share/soem_bringup/local_setup.zsh

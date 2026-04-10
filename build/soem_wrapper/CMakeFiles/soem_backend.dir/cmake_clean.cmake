@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/soem_backend.dir/src/ecat_node.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/ecat_node.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/soem_backend.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/soem_backend.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/dji_motor.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/dji_motor.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/dji_rc.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/dji_rc.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/dm_motor.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/dm_motor.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/dshot.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/dshot.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/hipnuc_imu_can.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/hipnuc_imu_can.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/lk_motor.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/lk_motor.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/onboard_pwm.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/onboard_pwm.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/sbus_rc.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/sbus_rc.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/super_cap.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/super_cap.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/tasks/vt13_rc.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/tasks/vt13_rc.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/utils/config_utils.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/utils/config_utils.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/utils/io_utils.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/utils/io_utils.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/utils/logger_utils.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/utils/logger_utils.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/utils/sys_utils.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/utils/sys_utils.cpp.o.d"
+  "CMakeFiles/soem_backend.dir/src/utils/task_utils.cpp.o"
+  "CMakeFiles/soem_backend.dir/src/utils/task_utils.cpp.o.d"
+  "soem_backend"
+  "soem_backend.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/soem_backend.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

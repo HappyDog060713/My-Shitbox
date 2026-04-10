@@ -1,0 +1,4 @@
+[01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid ChassisController::[01;32m[Kupdate[m[K()[m[K’:
+[01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/chassis_controller.cpp:59:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksteer_2_angle_err[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   59 |     float [01;35m[Ksteer_2_angle_err[m[K = br_t.err;
+      |           [01;35m[K^~~~~~~~~~~~~~~~~[m[K

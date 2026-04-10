@@ -1,0 +1,25 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/chassis_controller.dir/src/chassis_controller.cpp.o[0m
+[01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid ChassisController::[01;32m[Kupdate[m[K()[m[K’:
+[01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/chassis_controller.cpp:59:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksteer_2_angle_err[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   59 |     float [01;35m[Ksteer_2_angle_err[m[K = br_t.err;
+      |           [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[ 50%] [32m[1mLinking CXX executable chassis_controller[0m
+[100%] Built target chassis_controller
+-- Install configuration: ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/chassis_controller/chassis_controller
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/chassis_controller/chassis_controller" to ""
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/ament_index/resource_index/package_run_dependencies/chassis_controller
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/ament_index/resource_index/parent_prefix_path/chassis_controller
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/ament_prefix_path.sh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/path.sh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/path.dsv
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.bash
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.sh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.zsh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.dsv
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/ament_index/resource_index/packages/chassis_controller
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/cmake/chassis_controllerConfig.cmake
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/cmake/chassis_controllerConfig-version.cmake
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.xml

@@ -1,0 +1,508 @@
+[0.109s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.109s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=15, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7026abdabfb0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7026abf30290>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7026abf30290>>, mixin_verb=('build',))
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.153s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/txy/26Two_Wheel_Hero_test'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'ros'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extensions ['cmake', 'python']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'cmake'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'python'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extensions ['python_setup_py']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/img) by extension 'python_setup_py'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'ros'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extensions ['cmake', 'python']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'cmake'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'python'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extensions ['python_setup_py']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/docs/task-info) by extension 'python_setup_py'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'ros'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extensions ['cmake', 'python']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'cmake'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'python'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extensions ['python_setup_py']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/eeproms) by extension 'python_setup_py'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'ros'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extensions ['cmake', 'python']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'cmake'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'python'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extensions ['python_setup_py']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src) by extension 'python_setup_py'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/custom_msgs) by extension 'ros'
+[0.179s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EcatV2_Master/src/custom_msgs' with type 'ros.ament_cmake' and name 'custom_msgs'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem) by extension 'ros'
+[0.180s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EcatV2_Master/src/soem' with type 'ros.ament_cmake' and name 'soem'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/src/soem_wrapper) by extension 'ros'
+[0.181s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EcatV2_Master/src/soem_wrapper' with type 'ros.ament_cmake' and name 'soem_wrapper'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'ros'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extensions ['cmake', 'python']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'cmake'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'python'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extensions ['python_setup_py']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/EcatV2_Master/tools) by extension 'python_setup_py'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extensions ['colcon_pkg']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extension 'colcon_pkg'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extensions ['colcon_meta']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extension 'colcon_meta'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extensions ['ros']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/chassis_controller) by extension 'ros'
+[0.183s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chassis_controller' with type 'ros.ament_cmake' and name 'chassis_controller'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extension 'ignore'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extension 'ignore_ament_install'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extensions ['colcon_pkg']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/soem_bringup) by extension 'ros'
+[0.183s] DEBUG:colcon.colcon_core.package_identification:Package 'src/soem_bringup' with type 'ros.ament_cmake' and name 'soem_bringup'
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.200s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.200s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.204s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 339 installed packages in /opt/ros/jazzy
+[0.205s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'cmake_target' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'custom_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.235s] DEBUG:colcon.colcon_core.verb:Building package 'custom_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/txy/26Two_Wheel_Hero_test/build/custom_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs', 'merge_install': False, 'path': '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/custom_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'cmake_target' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'cmake_clean_cache' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'cmake_clean_first' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'cmake_force_configure' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'ament_cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'catkin_cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'soem' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.235s] DEBUG:colcon.colcon_core.verb:Building package 'soem' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/txy/26Two_Wheel_Hero_test/build/soem', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/txy/26Two_Wheel_Hero_test/install/soem', 'merge_install': False, 'path': '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem', 'symlink_install': False, 'test_result_base': None}
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'soem_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/txy/26Two_Wheel_Hero_test/build/soem_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup', 'merge_install': False, 'path': '/home/txy/26Two_Wheel_Hero_test/src/soem_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'chassis_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'chassis_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller', 'merge_install': False, 'path': '/home/txy/26Two_Wheel_Hero_test/src/chassis_controller', 'symlink_install': False, 'test_result_base': None}
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'cmake_clean_first' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'soem_wrapper' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'soem_wrapper' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/txy/26Two_Wheel_Hero_test/build/soem_wrapper', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper', 'merge_install': False, 'path': '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem_wrapper', 'symlink_install': False, 'test_result_base': None}
+[0.236s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.237s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.238s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/custom_msgs' with build type 'ament_cmake'
+[0.238s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/custom_msgs'
+[0.241s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.241s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.241s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.243s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem' with build type 'ament_cmake'
+[0.243s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem'
+[0.244s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.244s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.245s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/txy/26Two_Wheel_Hero_test/src/soem_bringup' with build type 'ament_cmake'
+[0.246s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/txy/26Two_Wheel_Hero_test/src/soem_bringup'
+[0.246s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.246s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.251s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/custom_msgs -- -j15 -l15
+[0.253s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem -- -j15 -l15
+[0.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem_bringup -- -j15 -l15
+[0.309s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem_bringup -- -j15 -l15
+[0.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem_bringup
+[0.327s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(soem_bringup)
+[0.328s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem_bringup
+[0.333s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup' for CMake module files
+[0.334s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup' for CMake config files
+[0.335s] Level 1:colcon.colcon_core.shell:create_environment_hook('soem_bringup', 'cmake_prefix_path')
+[0.335s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/hook/cmake_prefix_path.ps1'
+[0.335s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/hook/cmake_prefix_path.dsv'
+[0.336s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/hook/cmake_prefix_path.sh'
+[0.337s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/bin'
+[0.337s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/lib/pkgconfig/soem_bringup.pc'
+[0.337s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/lib/python3.12/site-packages'
+[0.337s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/bin'
+[0.337s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.ps1'
+[0.338s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.dsv'
+[0.338s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.sh'
+[0.339s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.bash'
+[0.340s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.zsh'
+[0.340s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/colcon-core/packages/soem_bringup)
+[0.341s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(soem_bringup)
+[0.341s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup' for CMake module files
+[0.341s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup' for CMake config files
+[0.341s] Level 1:colcon.colcon_core.shell:create_environment_hook('soem_bringup', 'cmake_prefix_path')
+[0.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/hook/cmake_prefix_path.ps1'
+[0.341s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/hook/cmake_prefix_path.dsv'
+[0.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/hook/cmake_prefix_path.sh'
+[0.342s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/bin'
+[0.342s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/lib/pkgconfig/soem_bringup.pc'
+[0.342s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/lib/python3.12/site-packages'
+[0.342s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/bin'
+[0.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.ps1'
+[0.343s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.dsv'
+[0.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.sh'
+[0.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.bash'
+[0.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/soem_bringup/package.zsh'
+[0.344s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/soem_bringup/share/colcon-core/packages/soem_bringup)
+[0.345s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem -- -j15 -l15
+[0.347s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem
+[0.359s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(soem)
+[0.360s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem' for CMake module files
+[0.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem
+[0.361s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem' for CMake config files
+[0.362s] Level 1:colcon.colcon_core.shell:create_environment_hook('soem', 'cmake_prefix_path')
+[0.362s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/hook/cmake_prefix_path.ps1'
+[0.362s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/hook/cmake_prefix_path.dsv'
+[0.362s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/hook/cmake_prefix_path.sh'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/lib'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/bin'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/lib/pkgconfig/soem.pc'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/lib/python3.12/site-packages'
+[0.364s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/bin'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.ps1'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.dsv'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.sh'
+[0.365s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.bash'
+[0.365s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.zsh'
+[0.365s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/soem/share/colcon-core/packages/soem)
+[0.365s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(soem)
+[0.366s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem' for CMake module files
+[0.366s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem' for CMake config files
+[0.366s] Level 1:colcon.colcon_core.shell:create_environment_hook('soem', 'cmake_prefix_path')
+[0.366s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/hook/cmake_prefix_path.ps1'
+[0.367s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/hook/cmake_prefix_path.dsv'
+[0.367s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/hook/cmake_prefix_path.sh'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/lib'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/bin'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/lib/pkgconfig/soem.pc'
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/lib/python3.12/site-packages'
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem/bin'
+[0.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.ps1'
+[0.368s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.dsv'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.sh'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.bash'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.zsh'
+[0.370s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/soem/share/colcon-core/packages/soem)
+[0.607s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/custom_msgs -- -j15 -l15
+[0.608s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/custom_msgs
+[0.692s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_msgs)
+[0.693s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs' for CMake module files
+[0.693s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/custom_msgs
+[0.693s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs' for CMake config files
+[0.694s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_msgs', 'cmake_prefix_path')
+[0.694s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/cmake_prefix_path.ps1'
+[0.694s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/cmake_prefix_path.dsv'
+[0.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/cmake_prefix_path.sh'
+[0.695s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib'
+[0.695s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_msgs', 'ld_library_path_lib')
+[0.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/ld_library_path_lib.ps1'
+[0.696s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/ld_library_path_lib.dsv'
+[0.696s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/ld_library_path_lib.sh'
+[0.696s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/bin'
+[0.696s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/pkgconfig/custom_msgs.pc'
+[0.696s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages'
+[0.696s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_msgs', 'pythonpath')
+[0.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/pythonpath.ps1'
+[0.697s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/pythonpath.dsv'
+[0.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/pythonpath.sh'
+[0.697s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/bin'
+[0.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.ps1'
+[0.698s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.dsv'
+[0.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.sh'
+[0.699s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.bash'
+[0.699s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.zsh'
+[0.699s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/colcon-core/packages/custom_msgs)
+[0.699s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_msgs)
+[0.699s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs' for CMake module files
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs' for CMake config files
+[0.700s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_msgs', 'cmake_prefix_path')
+[0.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/cmake_prefix_path.ps1'
+[0.701s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/cmake_prefix_path.dsv'
+[0.701s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/cmake_prefix_path.sh'
+[0.701s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib'
+[0.701s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_msgs', 'ld_library_path_lib')
+[0.702s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/ld_library_path_lib.ps1'
+[0.702s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/ld_library_path_lib.dsv'
+[0.702s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/ld_library_path_lib.sh'
+[0.702s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/bin'
+[0.702s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/pkgconfig/custom_msgs.pc'
+[0.702s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages'
+[0.703s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_msgs', 'pythonpath')
+[0.703s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/pythonpath.ps1'
+[0.703s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/pythonpath.dsv'
+[0.703s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/hook/pythonpath.sh'
+[0.704s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/bin'
+[0.704s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.ps1'
+[0.704s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.dsv'
+[0.704s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.sh'
+[0.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.bash'
+[0.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.zsh'
+[0.705s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/colcon-core/packages/custom_msgs)
+[0.705s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/txy/26Two_Wheel_Hero_test/src/chassis_controller' with build type 'ament_cmake'
+[0.705s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/txy/26Two_Wheel_Hero_test/src/chassis_controller'
+[0.705s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.705s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.708s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem_wrapper' with build type 'ament_cmake'
+[0.708s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem_wrapper'
+[0.708s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.708s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.715s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/chassis_controller -- -j15 -l15
+[0.718s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem_wrapper': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem/lib:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem_wrapper -- -j15 -l15
+[0.818s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem_wrapper' returned '0': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem/lib:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem_wrapper -- -j15 -l15
+[0.819s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem_wrapper': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem/lib:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem_wrapper
+[0.830s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(soem_wrapper)
+[0.830s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper' for CMake module files
+[0.830s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem_wrapper' returned '0': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/soem/lib:/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem_wrapper
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper' for CMake config files
+[0.831s] Level 1:colcon.colcon_core.shell:create_environment_hook('soem_wrapper', 'cmake_prefix_path')
+[0.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/hook/cmake_prefix_path.ps1'
+[0.831s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/hook/cmake_prefix_path.dsv'
+[0.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/hook/cmake_prefix_path.sh'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/bin'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib/pkgconfig/soem_wrapper.pc'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib/python3.12/site-packages'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/bin'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.ps1'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.dsv'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.sh'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.bash'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.zsh'
+[0.834s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/colcon-core/packages/soem_wrapper)
+[0.834s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(soem_wrapper)
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper' for CMake module files
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper' for CMake config files
+[0.835s] Level 1:colcon.colcon_core.shell:create_environment_hook('soem_wrapper', 'cmake_prefix_path')
+[0.835s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/hook/cmake_prefix_path.ps1'
+[0.835s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/hook/cmake_prefix_path.dsv'
+[0.835s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/hook/cmake_prefix_path.sh'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/bin'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib/pkgconfig/soem_wrapper.pc'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib/python3.12/site-packages'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/bin'
+[0.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.ps1'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.dsv'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.sh'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.bash'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.zsh'
+[0.838s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/colcon-core/packages/soem_wrapper)
+[8.276s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller' returned '0': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/chassis_controller -- -j15 -l15
+[8.277s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/chassis_controller
+[8.291s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chassis_controller)
+[8.292s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller' for CMake module files
+[8.292s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller' returned '0': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/chassis_controller
+[8.292s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller' for CMake config files
+[8.292s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_controller', 'cmake_prefix_path')
+[8.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/hook/cmake_prefix_path.ps1'
+[8.293s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/hook/cmake_prefix_path.dsv'
+[8.293s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/hook/cmake_prefix_path.sh'
+[8.294s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib'
+[8.294s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/bin'
+[8.294s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/pkgconfig/chassis_controller.pc'
+[8.294s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/python3.12/site-packages'
+[8.294s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/bin'
+[8.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.ps1'
+[8.294s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.dsv'
+[8.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.sh'
+[8.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.bash'
+[8.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.zsh'
+[8.295s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/colcon-core/packages/chassis_controller)
+[8.296s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chassis_controller)
+[8.296s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller' for CMake module files
+[8.296s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller' for CMake config files
+[8.296s] Level 1:colcon.colcon_core.shell:create_environment_hook('chassis_controller', 'cmake_prefix_path')
+[8.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/hook/cmake_prefix_path.ps1'
+[8.296s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/hook/cmake_prefix_path.dsv'
+[8.297s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/hook/cmake_prefix_path.sh'
+[8.297s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib'
+[8.297s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/bin'
+[8.297s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/pkgconfig/chassis_controller.pc'
+[8.297s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/python3.12/site-packages'
+[8.297s] Level 1:colcon.colcon_core.environment:checking '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/bin'
+[8.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.ps1'
+[8.298s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.dsv'
+[8.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.sh'
+[8.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.bash'
+[8.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.zsh'
+[8.299s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/colcon-core/packages/chassis_controller)
+[8.299s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.299s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.300s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[8.300s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.305s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.306s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.306s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.318s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.318s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/txy/26Two_Wheel_Hero_test/install/local_setup.ps1'
+[8.319s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/txy/26Two_Wheel_Hero_test/install/_local_setup_util_ps1.py'
+[8.320s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/txy/26Two_Wheel_Hero_test/install/setup.ps1'
+[8.321s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/txy/26Two_Wheel_Hero_test/install/local_setup.sh'
+[8.322s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/txy/26Two_Wheel_Hero_test/install/_local_setup_util_sh.py'
+[8.322s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/txy/26Two_Wheel_Hero_test/install/setup.sh'
+[8.323s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/txy/26Two_Wheel_Hero_test/install/local_setup.bash'
+[8.324s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/txy/26Two_Wheel_Hero_test/install/setup.bash'
+[8.325s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/txy/26Two_Wheel_Hero_test/install/local_setup.zsh'
+[8.325s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/txy/26Two_Wheel_Hero_test/install/setup.zsh'

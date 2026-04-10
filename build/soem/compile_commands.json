@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatbase.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatbase.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatbase.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatbase.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatcoe.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatcoe.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatcoe.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatcoe.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatconfig.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatconfig.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatconfig.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatconfig.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatdc.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatdc.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatdc.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatdc.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercateoe.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercateoe.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercateoe.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercateoe.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatfoe.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatfoe.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatfoe.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatfoe.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatmain.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatmain.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatmain.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatmain.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatprint.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatprint.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatprint.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatprint.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/soem/ethercatsoe.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatsoe.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem/ethercatsoe.c",
+  "output": "CMakeFiles/soem.dir/soem/soem/ethercatsoe.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/osal/linux/osal.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux/osal.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux/osal.c",
+  "output": "CMakeFiles/soem.dir/soem/osal/linux/osal.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/oshw/linux/nicdrv.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux/nicdrv.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux/nicdrv.c",
+  "output": "CMakeFiles/soem.dir/soem/oshw/linux/nicdrv.c.o"
+},
+{
+  "directory": "/home/txy/26Two_Wheel_Hero_test/build/soem",
+  "command": "/usr/bin/cc  -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/soem -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/osal/linux -I/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux  -Wall -Wextra -Werror -std=gnu99 -o CMakeFiles/soem.dir/soem/oshw/linux/oshw.c.o -c /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux/oshw.c",
+  "file": "/home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem/soem/oshw/linux/oshw.c",
+  "output": "CMakeFiles/soem.dir/soem/oshw/linux/oshw.c.o"
+}
+]

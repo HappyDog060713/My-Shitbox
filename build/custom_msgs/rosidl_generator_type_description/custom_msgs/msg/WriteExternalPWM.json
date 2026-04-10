@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "custom_msgs/msg/WriteExternalPWM",
+      "fields": [
+        {
+          "name": "channels",
+          "type": {
+            "type_id": 149,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "custom_msgs/msg/WriteExternalPWM",
+      "hash_string": "RIHS01_c0667b3d60bf675780c766c1da2359c5bb4a9a4b728a3410d87f3f4c36117f65"
+    }
+  ]
+}

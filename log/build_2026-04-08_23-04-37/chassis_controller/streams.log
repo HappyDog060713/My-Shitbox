@@ -1,0 +1,55 @@
+[0.009s] Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/txy/26Two_Wheel_Hero_test/src/chassis_controller -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/txy/26Two_Wheel_Hero_test/install/chassis_controller
+[0.054s] -- The C compiler identification is GNU 13.3.0
+[0.094s] -- The CXX compiler identification is GNU 13.3.0
+[0.106s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.182s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.182s] -- Detecting C compile features
+[0.182s] -- Detecting C compile features - done
+[0.189s] -- Detecting CXX compiler ABI info
+[0.264s] -- Detecting CXX compiler ABI info - done
+[0.271s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.271s] -- Detecting CXX compile features
+[0.271s] -- Detecting CXX compile features - done
+[0.274s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.383s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.469s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.506s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.517s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.531s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.546s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.609s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.612s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.684s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.698s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.717s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.781s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.793s] -- Found custom_msgs: 0.0.0 (/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake)
+[0.913s] -- Configuring done (0.9s)
+[0.923s] -- Generating done (0.0s)
+[0.927s] -- Build files have been written to: /home/txy/26Two_Wheel_Hero_test/build/chassis_controller
+[0.937s] Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller' returned '0': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/txy/26Two_Wheel_Hero_test/src/chassis_controller -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/txy/26Two_Wheel_Hero_test/install/chassis_controller
+[0.939s] Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/chassis_controller -- -j15 -l15
+[0.998s] [ 50%] [32mBuilding CXX object CMakeFiles/chassis_controller.dir/src/utils/power_limiter.cpp.o[0m
+[0.999s] [ 50%] [32mBuilding CXX object CMakeFiles/chassis_controller.dir/src/utils/pid.cpp.o[0m
+[1.000s] [ 75%] [32mBuilding CXX object CMakeFiles/chassis_controller.dir/src/chassis_controller.cpp.o[0m
+[1.010s] [01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/utils/pid.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kchassis_controllers/utils/pid.hpp: No such file or directory
+[1.011s]     1 | #include [01;31m[K"chassis_controllers/utils/pid.hpp"[m[K
+[1.011s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.011s] compilation terminated.
+[1.012s] gmake[2]: *** [CMakeFiles/chassis_controller.dir/build.make:90: CMakeFiles/chassis_controller.dir/src/utils/pid.cpp.o] Error 1
+[1.012s] gmake[2]: *** Waiting for unfinished jobs....
+[1.012s] [01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/utils/power_limiter.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kchassis_controllers/utils/power_limiter.hpp: No such file or directory
+[1.012s]     1 | #include [01;31m[K"chassis_controllers/utils/power_limiter.hpp"[m[K
+[1.012s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.012s] compilation terminated.
+[1.013s] gmake[2]: *** [CMakeFiles/chassis_controller.dir/build.make:104: CMakeFiles/chassis_controller.dir/src/utils/power_limiter.cpp.o] Error 1
+[1.684s] In file included from [01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/src/chassis_controller.cpp:1[m[K:
+[1.684s] [01m[K/home/txy/26Two_Wheel_Hero_test/src/chassis_controller/include/chassis_controller/chassis_controller.h:8:10:[m[K [01;31m[Kfatal error: [m[Kchassis_controller/utils/pid.hpp: No such file or directory
+[1.684s]     8 | #include [01;31m[K"chassis_controller/utils/pid.hpp"[m[K
+[1.684s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.684s] compilation terminated.
+[1.688s] gmake[2]: *** [CMakeFiles/chassis_controller.dir/build.make:76: CMakeFiles/chassis_controller.dir/src/chassis_controller.cpp.o] Error 1
+[1.689s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/chassis_controller.dir/all] Error 2
+[1.689s] gmake: *** [Makefile:146: all] Error 2
+[1.691s] Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/chassis_controller' returned '2': AMENT_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/chassis_controller -- -j15 -l15

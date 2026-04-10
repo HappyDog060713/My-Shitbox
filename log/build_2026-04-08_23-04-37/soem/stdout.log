@@ -1,0 +1,64 @@
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Detected OS is linux
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/txy/26Two_Wheel_Hero_test/build/soem
+[  7%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatbase.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatconfig.c.o[0m
+[ 23%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatdc.c.o[0m
+[ 30%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatmain.c.o[0m
+[ 38%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatcoe.c.o[0m
+[ 53%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatsoe.c.o[0m
+[ 53%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercateoe.c.o[0m
+[ 61%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatfoe.c.o[0m
+[ 69%] [32mBuilding C object CMakeFiles/soem.dir/soem/osal/linux/osal.c.o[0m
+[ 76%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatprint.c.o[0m
+[ 84%] [32mBuilding C object CMakeFiles/soem.dir/soem/oshw/linux/oshw.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/soem.dir/soem/oshw/linux/nicdrv.c.o[0m
+[100%] [32m[1mLinking C static library libsoem.a[0m
+[100%] Built target soem
+-- Install configuration: ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/library_path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/library_path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercat.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatbase.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatcoe.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatconfig.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatconfiglist.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatdc.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercateoe.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatfoe.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatmain.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatprint.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatsoe.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercattype.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/osal_defs.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/osal.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/nicdrv.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/oshw.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/lib/libsoem.a
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/ament_index/resource_index/package_run_dependencies/soem
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/ament_index/resource_index/parent_prefix_path/soem
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/ament_prefix_path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/ament_prefix_path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.bash
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.zsh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/ament_index/resource_index/packages/soem
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soem_EXPORTExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soem_EXPORTExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soemConfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soemConfig-version.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.xml

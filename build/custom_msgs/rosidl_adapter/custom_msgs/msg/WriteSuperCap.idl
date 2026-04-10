@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from custom_msgs/msg/WriteSuperCap.msg
+// generated code does not contain a copyright notice
+
+
+module custom_msgs {
+  module msg {
+    struct WriteSuperCap {
+      uint8 cap_enable;
+
+      uint8 do_charge;
+
+      uint8 max_charge_power;
+
+      uint8 allow_charge_power;
+    };
+  };
+};

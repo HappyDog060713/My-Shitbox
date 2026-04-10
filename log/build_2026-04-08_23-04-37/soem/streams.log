@@ -1,0 +1,70 @@
+[0.007s] Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/txy/26Two_Wheel_Hero_test/install/soem
+[0.050s] -- The C compiler identification is GNU 13.3.0
+[0.065s] -- Detecting C compiler ABI info
+[0.140s] -- Detecting C compiler ABI info - done
+[0.147s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.147s] -- Detecting C compile features
+[0.147s] -- Detecting C compile features - done
+[0.150s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.266s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.358s] -- Detected OS is linux
+[0.426s] -- Configuring done (0.4s)
+[0.429s] -- Generating done (0.0s)
+[0.431s] -- Build files have been written to: /home/txy/26Two_Wheel_Hero_test/build/soem
+[0.434s] Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/txy/26Two_Wheel_Hero_test/install/soem
+[0.435s] Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem -- -j15 -l15
+[0.483s] [  7%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatbase.c.o[0m
+[0.483s] [ 15%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatconfig.c.o[0m
+[0.483s] [ 23%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatdc.c.o[0m
+[0.485s] [ 30%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatmain.c.o[0m
+[0.487s] [ 38%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatcoe.c.o[0m
+[0.487s] [ 53%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatsoe.c.o[0m
+[0.487s] [ 53%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercateoe.c.o[0m
+[0.489s] [ 61%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatfoe.c.o[0m
+[0.489s] [ 69%] [32mBuilding C object CMakeFiles/soem.dir/soem/osal/linux/osal.c.o[0m
+[0.490s] [ 76%] [32mBuilding C object CMakeFiles/soem.dir/soem/soem/ethercatprint.c.o[0m
+[0.490s] [ 84%] [32mBuilding C object CMakeFiles/soem.dir/soem/oshw/linux/oshw.c.o[0m
+[0.492s] [ 92%] [32mBuilding C object CMakeFiles/soem.dir/soem/oshw/linux/nicdrv.c.o[0m
+[0.619s] [100%] [32m[1mLinking C static library libsoem.a[0m
+[0.653s] [100%] Built target soem
+[0.662s] Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/txy/26Two_Wheel_Hero_test/build/soem -- -j15 -l15
+[0.670s] Invoking command in '/home/txy/26Two_Wheel_Hero_test/build/soem': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem
+[0.677s] -- Install configuration: ""
+[0.677s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/library_path.sh
+[0.677s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/library_path.dsv
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercat.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatbase.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatcoe.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatconfig.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatconfiglist.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatdc.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercateoe.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatfoe.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatmain.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatprint.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercatsoe.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/ethercattype.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/osal_defs.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/osal.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/nicdrv.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/include/oshw.h
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/lib/libsoem.a
+[0.678s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/ament_index/resource_index/package_run_dependencies/soem
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/ament_index/resource_index/parent_prefix_path/soem
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/ament_prefix_path.sh
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/ament_prefix_path.dsv
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/path.sh
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/environment/path.dsv
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.bash
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.sh
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.zsh
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/local_setup.dsv
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.dsv
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/ament_index/resource_index/packages/soem
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soem_EXPORTExport.cmake
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soem_EXPORTExport-noconfig.cmake
+[0.679s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/ament_cmake_export_targets-extras.cmake
+[0.680s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soemConfig.cmake
+[0.680s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake/soemConfig-version.cmake
+[0.680s] -- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/package.xml
+[0.681s] Invoked command in '/home/txy/26Two_Wheel_Hero_test/build/soem' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/txy/26Two_Wheel_Hero_test/build/soem

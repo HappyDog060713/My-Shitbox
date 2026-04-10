@@ -1,0 +1,21 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/chassis_controller.dir/src/chassis_controller.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable chassis_controller[0m
+[100%] Built target chassis_controller
+-- Install configuration: ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/chassis_controller/chassis_controller
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/chassis_controller/lib/chassis_controller/chassis_controller" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/ament_index/resource_index/package_run_dependencies/chassis_controller
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/ament_index/resource_index/parent_prefix_path/chassis_controller
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/ament_prefix_path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/environment/path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.bash
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.zsh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/local_setup.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/ament_index/resource_index/packages/chassis_controller
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/cmake/chassis_controllerConfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/cmake/chassis_controllerConfig-version.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/chassis_controller/share/chassis_controller/package.xml

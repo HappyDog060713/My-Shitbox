@@ -1,0 +1,1105 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Configuring done (2.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/txy/26Two_Wheel_Hero_test/build/custom_msgs
+[  0%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[  0%] Built target ament_cmake_python_copy_custom_msgs
+running egg_info
+creating custom_msgs.egg-info
+writing custom_msgs.egg-info/PKG-INFO
+writing dependency_links to custom_msgs.egg-info/dependency_links.txt
+writing top-level names to custom_msgs.egg-info/top_level.txt
+writing manifest file 'custom_msgs.egg-info/SOURCES.txt'
+reading manifest file 'custom_msgs.egg-info/SOURCES.txt'
+writing manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[  0%] Built target ament_cmake_python_build_custom_msgs_egg
+[  0%] Built target custom_msgs__rosidl_generator_type_description
+[  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  1%] Built target custom_msgs__cpp
+[  1%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_djirc__functions.c.o[0m
+[  2%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_vt13_remote_control__type_support.c.o[0m
+[  2%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_djirc__description.c.o[0m
+[  3%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_sbusrc__type_support.c.o[0m
+[  3%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_sbusrc__functions.c.o[0m
+[  3%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_sbusrc__description.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_djirc__type_support.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_vt13_remote_control__functions.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_vt13_remote_control__description.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dshot__description.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dji_motor__functions.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dshot__functions.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dji_motor__description.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dji_motor__type_support.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dshot__type_support.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_dji_motor__functions.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_dji_motor__description.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_dji_motor__type_support.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_openloop_control__functions.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_openloop_control__description.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_torque_control__functions.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_torque_control__description.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__description.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__description.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__functions.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__description.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__functions.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__description.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__description.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__description.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__functions.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_lk_motor__functions.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_lk_motor__description.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_lk_motor__type_support.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_lk_motor_multi__description.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_lk_motor_multi__functions.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_lk_motor_multi__type_support.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_on_board_pwm__description.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_on_board_pwm__functions.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_external_pwm__description.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_external_pwm__type_support.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_external_pwm__functions.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_on_board_pwm__type_support.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_ms5837_ba30__description.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_ms5837_ba30__functions.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_adc__description.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_ms5837_ba30__type_support.c.o[0m
+[ 21%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_adc__functions.c.o[0m
+[ 21%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_adc__type_support.c.o[0m
+[ 21%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_canpmu__description.c.o[0m
+[ 22%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_canpmu__functions.c.o[0m
+[ 22%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_canpmu__type_support.c.o[0m
+[ 22%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_dm_motor__description.c.o[0m
+[ 23%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_dm_motor__functions.c.o[0m
+[ 23%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_dm_motor__type_support.c.o[0m
+[ 23%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_mit_control__description.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_mit_control__functions.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__functions.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__description.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.c.o[0m
+[ 26%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_speed_control__functions.c.o[0m
+[ 26%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_dm_motor_speed_control__description.c.o[0m
+[ 26%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_super_cap__description.c.o[0m
+[ 27%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_super_cap__functions.c.o[0m
+[ 27%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/read_super_cap__type_support.c.o[0m
+[ 27%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_super_cap__description.c.o[0m
+[ 27%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_super_cap__type_support.c.o[0m
+[ 28%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/write_super_cap__functions.c.o[0m
+[ 28%] [32m[1mLinking C shared library libcustom_msgs__rosidl_generator_c.so[0m
+[ 28%] Built target custom_msgs__rosidl_generator_c
+[ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_dji_motor__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_vt13_remote_control__type_support.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_djirc__type_support.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_sbusrc__type_support.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_dji_motor__type_support.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_dshot__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_speed_control_with_torque_limit__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_torque_control__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_openloop_control__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_multi_round_position_control__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_djirc__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_vt13_remote_control__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_sbusrc__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_dshot__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_dji_motor__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_dji_motor__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_openloop_control__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_torque_control__type_support.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_speed_control_with_torque_limit__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_single_round_position_control__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_multi_round_position_control__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_single_round_position_control__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_single_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_single_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_lk_motor_broadcast_current_control__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_lk_motor_broadcast_current_control__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_lk_motor__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_lk_motor_multi__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_lk_motor__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_on_board_pwm__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_lk_motor_multi__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_on_board_pwm__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_external_pwm__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_ms5837_ba30__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_adc__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_canpmu__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_dm_motor__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_external_pwm__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_djirc__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_ms5837_ba30__type_support.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_vt13_remote_control__type_support.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_dm_motor_mit_control__type_support.cpp.o[0m
+[ 44%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_djirc__type_support.c.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_vt13_remote_control__type_support.c.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_dm_motor_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_dm_motor_speed_control__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_adc__type_support.cpp.o[0m
+[ 46%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_sbusrc__type_support.c.o[0m
+[ 46%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_dshot__type_support.c.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_sbusrc__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_canpmu__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_dshot__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/read_super_cap__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_dji_motor__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_dm_motor__type_support.cpp.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_djirc__type_support.cpp.o[0m
+[ 50%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_dji_motor__type_support.c.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/write_super_cap__type_support.cpp.o[0m
+[ 51%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_dji_motor__type_support.c.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_dji_motor__type_support.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_djirc__type_support_c.cpp.o[0m
+[ 52%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_c.so[0m
+[ 52%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.c.o[0m
+[ 53%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.c.o[0m
+[ 53%] Built target custom_msgs__rosidl_typesupport_c
+[ 53%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_vt13_remote_control__type_support_c.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_sbusrc__type_support_c.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_dshot__type_support_c.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_dm_motor_mit_control__type_support.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_vt13_remote_control__type_support.cpp.o[0m
+[ 54%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.c.o[0m
+[ 54%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.c.o[0m
+[ 55%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.c.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_dji_motor__type_support_c.cpp.o[0m
+[ 55%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.c.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_dji_motor__type_support_c.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.cpp.o[0m
+[ 56%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.c.o[0m
+[ 57%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.c.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_sbusrc__type_support.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.cpp.o[0m
+[ 57%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_lk_motor__type_support.c.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_dshot__type_support.cpp.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_lk_motor_multi__type_support.c.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_on_board_pwm__type_support.c.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_dm_motor_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support_c.cpp.o[0m
+[ 61%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_external_pwm__type_support.c.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_ms5837_ba30__type_support.c.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_adc__type_support.c.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_canpmu__type_support.c.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_dji_motor__type_support.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support_c.cpp.o[0m
+[ 63%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_dm_motor__type_support.c.o[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support_c.cpp.o[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_dm_motor_speed_control__type_support.cpp.o[0m
+[ 63%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.c.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.cpp.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support_c.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_dji_motor__type_support.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/read_super_cap__type_support.cpp.o[0m
+[ 65%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.c.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/write_super_cap__type_support.cpp.o[0m
+[ 67%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.c.o[0m
+[ 67%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/read_super_cap__type_support.c.o[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.cpp.o[0m
+[ 67%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/write_super_cap__type_support.c.o[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_openloop_control__type_support.cpp.o[0m
+[ 69%] [32m[1mLinking C shared library libcustom_msgs__rosidl_typesupport_introspection_c.so[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_torque_control__type_support.cpp.o[0m
+[ 69%] Built target custom_msgs__rosidl_typesupport_introspection_c
+[ 69%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_speed_control_with_torque_limit__type_support.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_lk_motor__type_support.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support_c.cpp.o[0m
+[ 70%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_cpp.so[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support_c.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_multi_round_position_control__type_support.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_lk_motor_multi__type_support.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 71%] Built target custom_msgs__rosidl_typesupport_cpp
+[ 71%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_single_round_position_control__type_support.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support_c.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support_c.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_lk_motor__type_support_c.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_lk_motor_multi__type_support_c.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_on_board_pwm__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_single_round_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_on_board_pwm__type_support_c.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_lk_motor_broadcast_current_control__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_external_pwm__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_external_pwm__type_support_c.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_ms5837_ba30__type_support.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_adc__type_support.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_ms5837_ba30__type_support_c.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_canpmu__type_support.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_adc__type_support_c.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_lk_motor__type_support.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_lk_motor_multi__type_support.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_on_board_pwm__type_support.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_canpmu__type_support_c.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_dm_motor__type_support.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_external_pwm__type_support.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_ms5837_ba30__type_support.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_adc__type_support.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_canpmu__type_support.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_dm_motor__type_support.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_dm_motor__type_support_c.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support_c.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support_c.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support_c.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_dm_motor_mit_control__type_support.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_dm_motor_position_control_with_speed_limit__type_support.cpp.o[0m
+[ 84%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_dm_motor_speed_control__type_support.cpp.o[0m
+[ 84%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/read_super_cap__type_support_c.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/read_super_cap__type_support.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/write_super_cap__type_support.cpp.o[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/write_super_cap__type_support_c.cpp.o[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/read_super_cap__type_support.cpp.o[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/write_super_cap__type_support.cpp.o[0m
+[ 86%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[ 86%] Built target custom_msgs__rosidl_typesupport_introspection_cpp
+[ 86%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[ 87%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 87%] Built target custom_msgs__rosidl_typesupport_fastrtps_c
+[ 87%] Built target custom_msgs__rosidl_typesupport_fastrtps_cpp
+[ 87%] Built target custom_msgs
+[ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 87%] Built target custom_msgs__py
+[ 87%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_vt13_remote_control_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_djirc_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_sbusrc_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_dji_motor_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_speed_control_with_torque_limit_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_single_round_position_control_with_speed_limit_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_openloop_control_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_dshot_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_single_round_position_control_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_dji_motor_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_broadcast_current_control_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_torque_control_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_multi_round_position_control_with_speed_limit_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_lk_motor_multi_round_position_control_s.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_lk_motor_s.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_lk_motor_multi_s.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_external_pwm_s.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_on_board_pwm_s.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_ms5837_ba30_s.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_dm_motor_mit_control_s.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_dm_motor_s.c.o[0m
+[ 95%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_dm_motor_position_control_with_speed_limit_s.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_canpmu_s.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_adc_s.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_dm_motor_speed_control_s.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_read_super_cap_s.c.o[0m
+[ 97%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_write_super_cap_s.c.o[0m
+[ 97%] [32m[1mLinking C shared library libcustom_msgs__rosidl_generator_py.so[0m
+[ 97%] Built target custom_msgs__rosidl_generator_py
+[ 97%] [32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 97%] [32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 98%] [32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[ 99%] [32m[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so[0m
+[100%] Built target custom_msgs_s__rosidl_typesupport_fastrtps_c
+[100%] Built target custom_msgs_s__rosidl_typesupport_introspection_c
+[100%] Built target custom_msgs_s__rosidl_typesupport_c
+-- Install configuration: ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/ament_index/resource_index/rosidl_interfaces/custom_msgs
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDJIRC.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadVT13RemoteControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadSBUSRC.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDSHOT.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDJIMotor.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDJIMotor.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorOpenloopControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorTorqueControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSpeedControlWithTorqueLimit.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorMultiRoundPositionControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorMultiRoundPositionControlWithSpeedLimit.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSingleRoundPositionControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSingleRoundPositionControlWithSpeedLimit.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorBroadcastCurrentControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadLkMotor.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadLkMotorMulti.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteOnBoardPWM.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteExternalPWM.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadMS5837BA30.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadADC.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadCANPMU.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDmMotor.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorMITControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorPositionControlWithSpeedLimit.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorSpeedControl.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadSuperCap.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteSuperCap.json
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_torque_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dm_motor_mit_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_lk_motor.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_ms5837_ba30.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_dm_motor.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_super_cap.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_djirc.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dshot.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dji_motor.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_single_round_position_control_with_speed_limit.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dm_motor_position_control_with_speed_limit.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_multi_round_position_control_with_speed_limit.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_super_cap.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_openloop_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_broadcast_current_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_canpmu.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_sbusrc.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_multi_round_position_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_vt13_remote_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_speed_control_with_torque_limit.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_on_board_pwm.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_dji_motor.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_external_pwm.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_lk_motor_multi.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_single_round_position_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__struct.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__functions.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__functions.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__description.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dm_motor_speed_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_adc.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/library_path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/library_path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__type_support.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__rosidl_typesupport_introspection_c.h
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_lk_motor.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_single_round_position_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_external_pwm.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dji_motor.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dm_motor_speed_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_dji_motor.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_super_cap.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_super_cap.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_torque_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_ms5837_ba30.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_lk_motor_multi.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_multi_round_position_control_with_speed_limit.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_multi_round_position_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_adc.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_broadcast_current_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_sbusrc.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_speed_control_with_torque_limit.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_canpmu.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_vt13_remote_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dshot.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_openloop_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dm_motor_position_control_with_speed_limit.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_on_board_pwm.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_lk_motor_single_round_position_control_with_speed_limit.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/write_dm_motor_mit_control.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_dm_motor.hpp
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__traits.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__type_support.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__builder.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__struct.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/read_djirc.hpp
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/dds_fastrtps
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dji_motor__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_external_pwm__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_vt13_remote_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_broadcast_current_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control_with_speed_limit__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dshot__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_adc__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_on_board_pwm__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_ms5837_ba30__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dm_motor__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_djirc__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_super_cap__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_multi_round_position_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_super_cap__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_speed_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_canpmu__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_mit_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_speed_control_with_torque_limit__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_lk_motor_multi__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_torque_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_dji_motor__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_dm_motor_position_control_with_speed_limit__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_single_round_position_control_with_speed_limit__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/write_lk_motor_openloop_control__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/read_sbusrc__type_support.cpp
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/pythonpath.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/pythonpath.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_lk_motor_multi_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_sbusrc_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_broadcast_current_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_torque_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_speed_control_with_torque_limit.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_external_pwm.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_multi_round_position_control_with_speed_limit.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_dji_motor.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_super_cap.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_vt13_remote_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_single_round_position_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_position_control_with_speed_limit.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_mit_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_mit_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_lk_motor.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_multi_round_position_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dji_motor_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_sbusrc.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_djirc.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_torque_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_on_board_pwm_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_lk_motor_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_lk_motor_multi.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_dji_motor_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_single_round_position_control_with_speed_limit_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_speed_control_with_torque_limit_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_djirc_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_external_pwm_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_super_cap.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_openloop_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_adc.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_adc_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_speed_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_on_board_pwm.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_openloop_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_vt13_remote_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dshot_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_dm_motor_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_single_round_position_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_broadcast_current_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_dm_motor.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_canpmu.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_position_control_with_speed_limit_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_super_cap_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_ms5837_ba30_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_speed_control.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_canpmu_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/__init__.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dji_motor.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_multi_round_position_control_with_speed_limit_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_single_round_position_control_with_speed_limit.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_ms5837_ba30.py
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_multi_round_position_control_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_super_cap_s.c
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dshot.py
+Listing '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py'...
+Listing '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/__init__.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_adc.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_canpmu.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_dji_motor.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_djirc.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_dm_motor.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_lk_motor.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_lk_motor_multi.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_ms5837_ba30.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_sbusrc.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_super_cap.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_read_vt13_remote_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dji_motor.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_mit_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_position_control_with_speed_limit.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dm_motor_speed_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_dshot.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_external_pwm.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_broadcast_current_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_multi_round_position_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_multi_round_position_control_with_speed_limit.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_openloop_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_single_round_position_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_single_round_position_control_with_speed_limit.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_speed_control_with_torque_limit.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_lk_motor_torque_control.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_on_board_pwm.py'...
+Compiling '/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/msg/_write_super_cap.py'...
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so" to ""
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDJIRC.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadVT13RemoteControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadSBUSRC.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDSHOT.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDJIMotor.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDJIMotor.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorOpenloopControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorTorqueControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSpeedControlWithTorqueLimit.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorMultiRoundPositionControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorMultiRoundPositionControlWithSpeedLimit.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSingleRoundPositionControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSingleRoundPositionControlWithSpeedLimit.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorBroadcastCurrentControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadLkMotor.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadLkMotorMulti.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteOnBoardPWM.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteExternalPWM.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadMS5837BA30.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadADC.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadCANPMU.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDmMotor.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorMITControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorPositionControlWithSpeedLimit.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorSpeedControl.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadSuperCap.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteSuperCap.idl
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDJIRC.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadVT13RemoteControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadSBUSRC.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDSHOT.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDJIMotor.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDJIMotor.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorOpenloopControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorTorqueControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSpeedControlWithTorqueLimit.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorMultiRoundPositionControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorMultiRoundPositionControlWithSpeedLimit.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSingleRoundPositionControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorSingleRoundPositionControlWithSpeedLimit.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteLkMotorBroadcastCurrentControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadLkMotor.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadLkMotorMulti.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteOnBoardPWM.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteExternalPWM.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadMS5837BA30.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadADC.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadCANPMU.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadDmMotor.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorMITControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorPositionControlWithSpeedLimit.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteDmMotorSpeedControl.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/ReadSuperCap.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/msg/WriteSuperCap.msg
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/path.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/environment/path.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/local_setup.bash
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/local_setup.sh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/local_setup.zsh
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/local_setup.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cppExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/package.xml

@@ -1,0 +1,47 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found soem: 1.4.0 (/home/txy/26Two_Wheel_Hero_test/install/soem/share/soem/cmake)
+-- Found custom_msgs: 0.0.0 (/home/txy/26Two_Wheel_Hero_test/install/custom_msgs/share/custom_msgs/cmake)
+-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found ament_cmake_auto: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/txy/26Two_Wheel_Hero_test/src/EcatV2_Master/src/soem_wrapper/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/txy/26Two_Wheel_Hero_test/build/soem_wrapper
+[100%] Built target soem_backend
+-- Install configuration: ""
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/lib/soem_wrapper/soem_backend
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper//launch
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper//launch/.gitkeep
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper//config
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper//config/config.yaml
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/ament_index/resource_index/package_run_dependencies/soem_wrapper
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/ament_index/resource_index/parent_prefix_path/soem_wrapper
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/environment/ament_prefix_path.sh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/environment/path.sh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/environment/path.dsv
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/local_setup.bash
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/local_setup.sh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/local_setup.zsh
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/local_setup.dsv
+-- Installing: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.dsv
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/ament_index/resource_index/packages/soem_wrapper
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/cmake/soem_wrapperConfig.cmake
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/cmake/soem_wrapperConfig-version.cmake
+-- Up-to-date: /home/txy/26Two_Wheel_Hero_test/install/soem_wrapper/share/soem_wrapper/package.xml

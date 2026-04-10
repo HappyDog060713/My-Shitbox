@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from custom_msgs/msg/ReadSuperCap.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module custom_msgs {
+  module msg {
+    struct ReadSuperCap {
+      std_msgs::msg::Header header;
+
+      uint8 online;
+
+      uint8 cap_valid;
+
+      uint8 cap_status;
+
+      uint8 cap_remain_percentage;
+
+      uint8 chassis_power;
+
+      uint8 battery_voltage;
+
+      uint8 chassis_only_power;
+    };
+  };
+};

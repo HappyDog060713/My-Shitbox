@@ -1,0 +1,9 @@
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/uninstall.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/soem_bringup_uninstall.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/test.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/edit_cache.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/rebuild_cache.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/list_install_components.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/install.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/install/local.dir
+/home/txy/26Two_Wheel_Hero_test/build/soem_bringup/CMakeFiles/install/strip.dir

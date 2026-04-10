@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "custom_msgs/msg/WriteLkMotorMultiRoundPositionControl",
+      "fields": [
+        {
+          "name": "enable",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "angle",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "custom_msgs/msg/WriteLkMotorMultiRoundPositionControl",
+      "hash_string": "RIHS01_0506d64d4e0e698d59459004748d8fae720200830a43496b0ee2e58d9c9f4e8f"
+    }
+  ]
+}
